@@ -1,10 +1,9 @@
 <?php
 
-require_once('../class.writeexcel_workbook.inc.php');
-require_once('../class.writeexcel_worksheet.inc.php');
+require 'vendor/autoload.php';
 
 $fname = tempnam(sys_get_temp_dir(), "textwrap.xls");
-$workbook = &new writeexcel_workbook($fname);
+$workbook = new writeexcel_workbook($fname);
 $worksheet = &$workbook->addworksheet();
 
 # Set the column width for columns 1, 2 and 3

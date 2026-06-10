@@ -3,17 +3,16 @@
 # Demonstrates Spreadsheet::WriteExcel's named colors and the Excel
 # color palette.
 #
-# reverse('©'), March 2002, John McNamara, jmcnamara@cpan.org
+# reverse('ï¿½'), March 2002, John McNamara, jmcnamara@cpan.org
 
 # PHP port by Johann Hanne, 2005-11-01
 
 set_time_limit(10);
 
-require_once('../class.writeexcel_workbook.inc.php');
-require_once('../class.writeexcel_worksheet.inc.php');
+require 'vendor/autoload.php';
 
 $fname = tempnam(sys_get_temp_dir(), "colors.xls");
-$workbook = &new writeexcel_workbook($fname);
+$workbook = new writeexcel_workbook($fname);
 
 # Some common formats
 $center  =& $workbook->addformat(array('align' => 'center'));

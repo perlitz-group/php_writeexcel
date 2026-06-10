@@ -14,12 +14,19 @@
         }
     ],
     "require": {
-        "php": ">=5.3.0"
+        "php": ">=5.3.0",
+        "thoroc/php_ole": "dev-master#62826524dd22bbd70f065652bdb8ed5d006daef8"
     },
     "autoload": {
         "psr-0": { },
         "classmap": [
             "src"
         ]
-    }
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/thoroc/php_ole"
+        }
+    ]
 }

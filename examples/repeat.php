@@ -2,11 +2,10 @@
 
 set_time_limit(10);
 
-require_once('../class.writeexcel_workbook.inc.php');
-require_once('../class.writeexcel_worksheet.inc.php');
+require 'vendor/autoload.php';
 
 $fname = tempnam(sys_get_temp_dir(), "repeat.xls");
-$workbook = &new writeexcel_workbook($fname);
+$workbook = new writeexcel_workbook($fname);
 $worksheet = &$workbook->addworksheet();
 
 $worksheet->repeat_rows(0, 1);

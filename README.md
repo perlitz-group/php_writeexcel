@@ -9,28 +9,19 @@ and forked by Craig Manley adding more tweaks and some added drop-in compatibili
 
 Dependencies
 ============
-To use this library, please install [php_ole](https://github.com/thoroc/php_ole) which allow to write big Excel files (larger than 7MB).
 
+To use this library, please install [php_ole](https://github.com/thoroc/php_ole) which allow to write 
+big Excel files (larger than 7MB) – this is done automatically if you install this library with Composer.
 
-Example for your `composer.json` file:
+Install with Composer:
 
 ```
-{
-    "repositories": [
-      {
-        "type": "vcs",
-        "url": "https://github.com/thoroc/php_ole"
-      }
-    ],
-    "require": {
-        "thoroc/php_ole": "dev-master",
-        "perlitz-group/php_writeexcel": "dev-master"
-    }
-}
+composer require perlitz-group/php_writeexcel dev-main
 ```
 
 Perfomance comparison
 =====================
+
 Update by Craig Manley, 2015-12-06:
 Writing a table of 8 fields and 950 rows to an Excel file resulted in these average elapsed times:
 ```
@@ -50,4 +41,4 @@ Original Documentation
  * [FAQ](doc/FAQ)
  * [TODO](doc/TODO)
  * [CONTRIBUTION](doc/THANKS)
- * [CHANGELGO](doc/CHANGELOG)
+ * [CHANGELOG](doc/CHANGELOG)

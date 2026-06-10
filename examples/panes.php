@@ -2,17 +2,16 @@
 
 # Example of using the WriteExcel module to create worksheet panes.
 #
-# reverse('©'), May 2001, John McNamara, jmcnamara@cpan.org
+# reverse('ï¿½'), May 2001, John McNamara, jmcnamara@cpan.org
 
 # PHP port by Johann Hanne, 2005-11-01
 
 set_time_limit(10);
 
-require_once('../class.writeexcel_workbook.inc.php');
-require_once('../class.writeexcel_worksheet.inc.php');
+require 'vendor/autoload.php';
 
 $fname = tempnam(sys_get_temp_dir(), "panes.xls");
-$workbook = &new writeexcel_workbook($fname);
+$workbook = new writeexcel_workbook($fname);
 
 $worksheet1 =& $workbook->addworksheet('Panes 1');
 $worksheet2 =& $workbook->addworksheet('Panes 2');
