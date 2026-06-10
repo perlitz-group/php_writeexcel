@@ -1,3 +1,6 @@
+2026-06-10 (f7h)
+- PHP 8.5 compatibility
+
 2022-01-27 (f7h)
 - Forked from thoroc/php_writeexcel
 - Compatibility with PHP 7.4
