@@ -1,3 +1,8 @@
+2022-01-27 (f7h)
+- Forked from thoroc/php_writeexcel
+- Compatibility with PHP 7.4
+- Other fixes
+
 2015-12-06 (Craig Manley)
 -	Forked by me (Craig Manley) from https://github.com/thoroc/php_writeexcel
     which is almost an exact copy of 0.3.0 with a few warning suppressions,

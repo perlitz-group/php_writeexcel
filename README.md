@@ -1,6 +1,8 @@
 php_writeexcel
 ==============
 
+Forked from https://github.com/thoroc/php_writeexcel.
+
 PHP port of John McNamara's Spreadsheet::WriteExcel by Johann Hanne,
 with some tweaks by Thomas Roche (https://github.com/thoroc/php_writeexcel),
 and forked by Craig Manley adding more tweaks and some added drop-in compatibility with PEAR's Spreadsheet_Excel_Writer.
