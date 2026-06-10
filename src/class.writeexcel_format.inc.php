@@ -120,7 +120,7 @@ class writeexcel_format
     public function copy($other)
     {
         $xf = $this->_xf_index;   // Backup XF index
-        foreach ($other as $key->$value) {
+        foreach ($other as $key => $value) {
             $this->{$key} = $value;
         }
         $this->_xf_index = $xf;   // Restore XF index
@@ -455,7 +455,6 @@ class writeexcel_format
             case 'vcentre':
             case 'vcenter':
                 $this->set_text_v_align(1);
-                break;
                 break;
 
             case 'bottom':

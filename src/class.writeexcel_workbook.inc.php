@@ -744,7 +744,7 @@ class writeexcel_workbook extends writeexcel_biffwriter
         # The default font index is 0
         #
         $format = $this->_tmp_format;
-        $xf;
+        #$xf;
 
         for ($c = 0; $c < 15; ++$c) {
             $xf = $format->get_xf('style'); # Style XF

@@ -1687,11 +1687,11 @@ class writeexcel_worksheet extends writeexcel_biffwriter
         #
         $absolute = 0x02; # Bit mask
 
-        if (!preg_match('[\\]', $url)) {
+        if (!preg_match('[\\\\]', $url)) {
             $absolute = 0x00;
         }
 
-        if (preg_match('[^\.\.\\]', $url)) {
+        if (preg_match('[^\.\.\\\\]', $url)) {
             $absolute = 0x00;
         }
 
@@ -1745,7 +1745,7 @@ class writeexcel_worksheet extends writeexcel_biffwriter
             $unknown1.
             $link_type.
             $unknown2.
-            $up_count.
+            ($up_count ?? null) .
             $dir_short_len.
             $dir_short.
             $unknown3.
