@@ -15,18 +15,12 @@
     ],
     "require": {
         "php": "^8.0",
-        "thoroc/php_ole": "dev-master#62826524dd22bbd70f065652bdb8ed5d006daef8"
+        "perlitz-group/php_ole": "dev-main"
     },
     "autoload": {
         "psr-0": { },
         "classmap": [
             "src"
         ]
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/thoroc/php_ole"
-        }
-    ]
+    }
 }
